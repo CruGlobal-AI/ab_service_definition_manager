@@ -1,7 +1,7 @@
 {
    "name": "definition_manager",
    "type": "module",
-   "version": "1.5.11+p11700",
+   "version": "1.5.12+p11800",
    "description": "(AppBuilder) A service to manage the definitions for a running AppBuilder platform.",
    "main": "app.js",
    "author": "Johnny Hausman",
